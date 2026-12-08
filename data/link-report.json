@@ -1,12 +1,54 @@
 {
-  "checked_at": "2026-12-01T00:11:14",
+  "checked_at": "2026-12-08T00:39:33",
   "total": 28,
-  "ok": 24,
+  "ok": 8,
   "dead": [],
   "unknown": [
     {
+      "asin": "B007F183LK",
+      "name": "Baratza Encore",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B07CSKGLMM",
+      "name": "OXO Brew Conical Burr Grinder",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B00018RRRK",
+      "name": "Cuisinart Supreme Grind DBM-8",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B0CNDBVVDG",
+      "name": "TIMEMORE Chestnut C3",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B007VACS0W",
+      "name": "Hario V60 Ceramic Dripper (02)",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
       "asin": "B0CYLZ97S3",
       "name": "Hario V60 Ceramic Dripper + 100 Filters",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B0000YWF5E",
+      "name": "Chemex Classic 6-Cup",
       "http": 200,
       "state": "blocked",
       "was": "ok"
@@ -28,6 +70,76 @@
     {
       "asin": "B005YR0F40",
       "name": "Bonavita 1L Gooseneck",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B07JVD78TT",
+      "name": "Breville Bambino Plus",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B00CH9QWOU",
+      "name": "Breville Barista Express",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B00004RFRU",
+      "name": "Bialetti Moka Express 6-Cup",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B00FFLY64U",
+      "name": "Takeya Cold Brew Maker 1qt",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B00JVSVM36",
+      "name": "OXO Good Grips Cold Brew",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B07VJJJ764",
+      "name": "County Line Kitchen 64oz Cold Brew",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B00I7JKAQ0",
+      "name": "Hario Mizudashi 1000ml",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B07YVL8SF3",
+      "name": "AeroPress Go",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B07QKF1V3M",
+      "name": "Stanley Hold Tight Percolator 1.1qt",
+      "http": 200,
+      "state": "blocked",
+      "was": "ok"
+    },
+    {
+      "asin": "B01EOOHEAQ",
+      "name": "Stanley Adventure Percolator 6-Cup",
       "http": 200,
       "state": "blocked",
       "was": "ok"
